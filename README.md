@@ -109,7 +109,6 @@ Setup per project:
    authenticates with a bearer token (Coolify), store it as
    `DEPLOY_HOOK_TOKEN` and set `with: { method: GET }` if the host requires
    it.
-
 3. Set the repository variable `DEPLOY_ENABLED` to `true`. Without it the
    job is skipped, so repositories without a host pay no minute for it.
 
